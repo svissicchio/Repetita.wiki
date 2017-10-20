@@ -1,4 +1,4 @@
-You can also clone the source and build/install repetita following the next instructions.
+Please, refer to the following instructions to download source files, and build/install REPETITA.
 
 First, clone the repository on your system, using: ::
 
