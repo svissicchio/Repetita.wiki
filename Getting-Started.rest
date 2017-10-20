@@ -12,6 +12,8 @@ Next, compile the source code. ::
 
   $ ./compile
 
+A couple of **warnings** about the compilation follow.
+
 The compilation command downloads the code dependencies and compiles the source files. Under the hood, the command runs sbt_: It will therefore preventively check for sbt to be installed on your machine. If not, it will ask you to install it.
 
 Also, to run LP/MIP based solvers, you'll have to install gurobi Gurobi_. After installation, you'll also have to copy gurobi.jar inside lib/ in the repetita directory. Please, **install Gurobi before compiling**; otherwise, the ./compile script will return a compilation error and will require you to perform those steps.
