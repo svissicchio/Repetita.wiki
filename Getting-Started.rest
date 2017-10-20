@@ -1,5 +1,3 @@
-A nightly build (jar file and Javadoc) is available from our CI Server Jenkins_.
-
 You can also clone the source and build/install repetita following the next instructions.
 
 First, clone the repository on your system, using: ::
