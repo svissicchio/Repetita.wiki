@@ -8,10 +8,10 @@
     - [Adding Problem Instances][ext-instances]
 
 
-[home]: https://github.com/stefanovis/repetita/wiki/Home
-[started]: https://github.com/stefanovis/repetita/wiki/Getting-Started
-[using]: https://github.com/stefanovis/repetita/wiki/Using-REPETITA
-[extending]: https://github.com/stefanovis/repetita/wiki/Extending-REPETITA
-[ext-solvers]: https://github.com/stefanovis/repetita/wiki/Adding-Solvers
-[ext-scenarios]: https://github.com/stefanovis/repetita/wiki/Adding-Scenarios
-[ext-instances]: https://github.com/stefanovis/repetita/wiki/Adding-Problem-Instances
+[home]: https://github.com/svissicchio/Repetita/wiki/Home
+[started]: https://github.com/svissicchio/Repetita/wiki/Getting-Started
+[using]: https://github.com/svissicchio/Repetita/wiki/Using-REPETITA
+[extending]: https://github.com/svissicchio/Repetita/wiki/Extending-REPETITA
+[ext-solvers]: https://github.com/svissicchio/Repetita/wiki/Adding-Solvers
+[ext-scenarios]: https://github.com/svissicchio/Repetita/wiki/Adding-Scenarios
+[ext-instances]: https://github.com/svissicchio/Repetita/wiki/Adding-Problem-Instances
