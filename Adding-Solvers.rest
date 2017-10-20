@@ -63,6 +63,6 @@ Two options are available to implement a new solver.
 
 - The second option is to re-implement the algorithm from scratch, in Java, exploiting the functions made available by REPETITA. For an example of this option, we refer the reader to the implementation of ``edu.repetita.solvers.wo.TabuIGPWO``, that implements a Local Search inspired by the IGP link weight optimization proposed by `Fortz and Thorup`_.
 
-.. _here : https://github.com/stefanovis/repetita/wiki/Adding-Problem-Instances
+.. _here : https://github.com/svissicchio/Repetita/wiki/Adding-Problem-Instances
 .. _DEFO : http://sites.uclouvain.be/defo/
 .. _`Fortz and Thorup` : https://doi.org/10.1109/INFCOM.2000.832225
