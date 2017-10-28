@@ -1,4 +1,6 @@
-Please, refer to the following instructions to download source files, and build/install REPETITA.
+A nightly build (jar file and Javadoc) is available from our continuous integration server Jenkins_.
+
+Alternatively, you can refer to the following instructions to download the source files, and build/install REPETITA.
 
 First, clone the repository on your system, using: ::
 
