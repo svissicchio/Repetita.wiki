@@ -1,5 +1,5 @@
 The easiest use case for Repetita is to run one of its already implemented solvers from command line.
-Say you have a topology a demands file called, respectively, instance.graph and instance.demands in the data/ directory.
+Say you have a topology and a demands file called, respectively, ``instance.graph`` and ``instance.demands`` in the ``data/`` directory. 
 The following commands will produce, in 10 seconds, an ``instance.paths`` file containing a Segment Routing path for every demand.
 
 -----------------------------------
