@@ -2,11 +2,11 @@ Please, refer to the following instructions to download the source files, and bu
 
 First, clone the repository on your system, using: ::
 
-  $ git clone https://github.com/stefanovis/repetita.git
+  $ git clone https://github.com/svissicchio/Repetita.git
 
-Enter the ``repetita`` folder created inside your current directory. ::
+Enter the ``Repetita`` folder created inside your current directory. ::
 
-  $ cd repetita 
+  $ cd Repetita 
 
 Next, compile the source code. ::
 
